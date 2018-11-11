@@ -1,0 +1,21 @@
+## Bids and Asks
+- coin `string`
+- userId `string`
+- owner `string`
+- price `double`
+- volume `double`
+- lat `float`
+- lng `float`
+- isBid `boolean`
+- timestamp `timestamp`
+- location `object`
+- offers `array of ids`
+
+## Offers
+- volume `double`
+- userId `string`
+- owner `string`
+- bid `boolean`
+- timestamp `timestamp`
+- id `string`
+- postId `string`
