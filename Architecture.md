@@ -20,7 +20,7 @@
 - coin `string`
 - id `string`
 - postId `string`
-- accepted `boolean`
+- status `string`
 
 ## User
 - username `string`
