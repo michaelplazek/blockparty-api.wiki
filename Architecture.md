@@ -17,6 +17,7 @@
 - owner `string`
 - bid `boolean`
 - timestamp `timestamp`
+- coin `string`
 - id `string`
 - postId `string`
 - accepted `boolean`
