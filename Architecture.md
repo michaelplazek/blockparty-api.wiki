@@ -31,7 +31,7 @@
 - id `string`
 - coin `string`
 - volume `double`
-- coin `string`
+- price `string`
 
 ## User
 - username `string`
