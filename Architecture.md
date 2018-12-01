@@ -25,7 +25,9 @@
 
 ## Transaction
 - sellerId `string`
+- sellerUsername `string`
 - buyerId `string`
+- buyerUsername `string`
 - id `string`
 - coin `string`
 - volume `double`
