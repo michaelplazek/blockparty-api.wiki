@@ -7,6 +7,7 @@
 - lat `float`
 - lng `float`
 - isBid `boolean`
+- isAccepted `boolean`
 - timestamp `timestamp`
 - location `object`
 - offers `array of ids`
