@@ -22,6 +22,14 @@
 - postId `string`
 - status `string`
 
+## Transaction
+- sellerId `string`
+- buyerId `string`
+- id `string`
+- coin `string`
+- volume `double`
+- coin `string`
+
 ## User
 - username `string`
 - password `hashed string`
