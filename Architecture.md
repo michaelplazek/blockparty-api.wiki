@@ -33,6 +33,8 @@
 - volume `double`
 - price `string`
 - contactInfo `string`
+- postId `string`
+- bid `boolean`
 
 ## User
 - username `string`
