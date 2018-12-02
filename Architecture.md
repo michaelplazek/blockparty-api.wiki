@@ -32,6 +32,7 @@
 - coin `string`
 - volume `double`
 - price `string`
+- contactInfo `string`
 
 ## User
 - username `string`
