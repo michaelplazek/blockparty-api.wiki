@@ -41,6 +41,5 @@
 - password `hashed string`
 - id `string`
 - created `timestamp`
-- completedOffers `int`
 - completedTransactions `int`
-- reputation `double` *EVENTUALLY*
+- reputation `double`
