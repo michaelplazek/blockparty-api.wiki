@@ -42,4 +42,5 @@
 - id `string`
 - created `timestamp`
 - completedTransactions `int`
+- cancelledTransactions `int`
 - reputation `double`
