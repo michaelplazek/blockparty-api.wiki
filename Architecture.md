@@ -43,3 +43,4 @@
 - created `timestamp`
 - completedTransactions `int`
 - cancelledTransactions `int`
+- subscription `object`
