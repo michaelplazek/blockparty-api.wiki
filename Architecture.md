@@ -16,6 +16,7 @@
 - volume `double`
 - userId `string`
 - owner `string`
+- username `string`
 - bid `boolean`
 - timestamp `timestamp`
 - coin `string`
