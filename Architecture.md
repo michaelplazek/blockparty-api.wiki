@@ -49,3 +49,4 @@
 ## Remote - used to track multiple login attempts
 - ip `string`
 - attempts `int`
+- nextTry `Date`
