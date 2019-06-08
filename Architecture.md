@@ -45,3 +45,7 @@
 - completedTransactions `int`
 - cancelledTransactions `int`
 - subscription `object`
+
+## Remote - used to track multiple login attempts
+- ip `string`
+- attempts `int`
