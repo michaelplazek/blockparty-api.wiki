@@ -1,3 +1,5 @@
+# Data Structures
+
 ## Bids and Asks
 - coin `string`
 - userId `string`
@@ -11,6 +13,7 @@
 - timestamp `timestamp`
 - location `object`
 - offers `array of ids`
+- reputation `float`
 
 ## Offers
 - volume `double`
@@ -50,3 +53,13 @@
 - ip `string`
 - attempts `int`
 - nextTry `Date`
+
+# Database
+The production database is a AWS-hosted MongoDB instance being managed through [mLab](https://mlab.com).
+```
+mongodb://<dbuser>:<dbpassword>@ds341797-a0.mlab.com:41797,ds341797-a1.mlab.com:41797/blockparty-prod?replicaSet=rs-ds341797
+```
+The development database is a MongoDB instance managed by mLabs.
+```
+mongodb://<dbuser>:<dbpassword>(@ds033133.mlab.com:33133/cash-for-crypto-db
+```
