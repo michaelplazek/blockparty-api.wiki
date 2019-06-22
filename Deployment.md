@@ -7,7 +7,7 @@ blockparty-prod.us-east-1.elasticbeanstalk.com
 ```
 API URL 
 ```
-http://ec2-3-212-182-134.compute-1.amazonaws.com:8081
+https://infinity.blockparty-prod.com
 ```
 
 ## Prepare and deploy 
