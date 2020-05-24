@@ -1,5 +1,5 @@
 # Deployment
-This explains how to deploy the Blockparty API. It will be served on an AWS Elastic Beanstalk EC2 instance with a Node.JS environment.
+This explains how to deploy the Blockparty API. It will be served on an AWS Elastic Beanstalk EC2 instance with a Node.JS environment. The database is a MongoDB instance running in Atlas MongoDB.
 
 Environment URL
 ```
